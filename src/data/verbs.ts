@@ -146,7 +146,7 @@ export const PATTERN2_VERBS: VerbEntry[] = [
       { phrase: 'rest assured', meaning: '안심하다, 확신하다' },
       { phrase: 'rest easy', meaning: '마음을 놓다' },
       { phrase: 'rest content', meaning: '만족하며 지내다' },
-      { phrase: 'rest silent', meaning: '조용히 멈춰 있다' },
+      { phrase: 'rest secure', meaning: '안심하고 있다' },
     ],
   },
   {
@@ -530,7 +530,7 @@ export const PATTERN2_VERBS: VerbEntry[] = [
     coreMeaning: '(알고 보니) 결국 ~로 드러나다',
     nuance: '처음 예상과는 달리 최종 결과나 진실이 무엇이었는지 밝혀질 때 자주 쓰이는 핵심 구동사입니다.',
     formulaNote: 'S + turn out + 형용사 / (to be) + 명사',
-    trapPoint: '"모든 일이 잘 풀리다"일 때 turn out finely(×)가 아니라 형용사 turn out fine(○) 또는 부사 없이 잘 되다(work out well)와 구별해야 합니다.',
+    trapPoint: '"모든 일이 잘 풀리다"는 turn out finely(×)가 아니라 형용사 보어를 쓴 turn out fine(○)입니다. 참고로 turn out well도 자연스러운 표현이니 well을 오답으로 처리하지 않도록 주의하세요.',
     example: {
       subject: 'The rumor',
       verb: 'turned out',

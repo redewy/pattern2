@@ -1,20 +1,14 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 2형식 동사 마스터 노트
 
-# Run and deploy your AI Studio app
+상태·변화·감각·판명·인상 5개 의미 그룹, 22개 필수 2형식 동사를 플래시카드, 형용사 보어 함정 퀴즈, 오답 집중 복습으로 익히는 학습 웹앱입니다. 학습 기록은 브라우저(localStorage)에 저장되며 로그인·API 키가 필요 없습니다.
 
-This contains everything you need to run your app locally.
+## 로컬 실행
 
-View your app in AI Studio: https://ai.studio/apps/546cb469-3d97-4a79-a154-3563abc19066
+```bash
+npm install
+npm run dev
+```
 
-## Run Locally
+## 배포
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Vercel에서 Vite 프로젝트로 자동 인식됩니다 (Build: `npm run build`, Output: `dist`).

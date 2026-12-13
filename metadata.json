@@ -1,0 +1,6 @@
+{
+  "name": "2형식 동사 마스터 노트",
+  "description": "상태·변화·감각·판명 22개 필수 2형식 동사를 의미 그룹별 플래시카드와 형용사 보어 함정 퀴즈, 오답 집중 복습으로 익히는 영문법 암기 노트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
